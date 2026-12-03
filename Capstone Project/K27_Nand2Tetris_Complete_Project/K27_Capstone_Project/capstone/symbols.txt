@@ -1,0 +1,10 @@
+// K=27; labels and variables (predefined symbols excluded)
+ADDR=17
+COLOR=16
+DRAW=10
+PAINT=15
+ROWLOOP=23
+ROWS=18
+START=0
+WORDLOOP=27
+WORDS=19

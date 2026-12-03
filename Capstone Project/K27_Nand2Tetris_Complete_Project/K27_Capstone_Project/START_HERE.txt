@@ -1,0 +1,10 @@
+K=27 NAND2TETRIS CAPSTONE
+
+1. Extract this folder.
+2. Open capstone/README.md.
+3. Run: python capstone/assembler.py capstone/Box.asm
+4. Open the HDL files in the Nand2Tetris Hardware Simulator and run your course test scripts.
+5. Open capstone/Box.hack in the CPU Emulator, test keyboard press/release, and capture screenshots.
+6. Fill in your name/roll number and paste your genuine screenshots into report/K27_Capstone_Report.docx or PDF.
+
+The HDL test screenshots are not fabricated. The official .tst files are course/lab-provided and are not included in this package.
